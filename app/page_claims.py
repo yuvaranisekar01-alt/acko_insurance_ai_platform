@@ -167,7 +167,7 @@ if submitted:
         )
         st.info(f"Saved to S3: {form_key}")
     except Exception as e:
-        st.warning(f"Could not save to S3: {e}")
+        st.warning(f"S3 saving is only enabled on the deployed server: {e}")
 
     try:
         save_claim_submission({**raw_input, "vehicle_type": vehicle_type}, prediction)
